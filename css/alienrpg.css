@@ -719,686 +719,6 @@ button:focus {
   margin-left: 7px;
 }
 
-.spanner-icon {
-  display: inline-block;
-  width: 30px;
-  height: 25px;
-  padding: 0px;
-  margin: 1px;
-  background: url(../images/mother-instructions/spanner-icon.webp);
-}
-
-.character-sheet-img {
-  display: block;
-  width: 464px;
-  height: 500px;
-  margin-left: auto;
-  margin-right: auto;
-  background-size: 100%;
-  border: 0;
-  background: url(../images/mother-instructions/character-sheet-img.webp);
-}
-
-.creature-sheet-img {
-  display: block;
-  width: 500px;
-  height: 477px;
-  margin-left: auto;
-  margin-right: auto;
-  background-size: 100%;
-  border: 0;
-  background: url(../images/mother-instructions/creature-sheet-img.webp);
-}
-
-.character-header {
-  display: block;
-  width: 500px;
-  height: 152px;
-  margin-left: auto;
-  margin-right: auto;
-  background-size: 100%;
-  border: 0;
-  background: url(../images/mother-instructions/character-header.webp);
-}
-
-.synthetic-header {
-  display: block;
-  width: 500px;
-  height: 155px;
-  margin-left: auto;
-  margin-right: auto;
-  background-size: 100%;
-  border: 0;
-  background: url(../images/mother-instructions/synthetic-header.webp);
-}
-
-.agil-mod {
-  display: block;
-  width: 403px;
-  height: 162px;
-  margin-left: auto;
-  margin-right: auto;
-  background-size: 100%;
-  border: 0;
-  background: url(../images/mother-instructions/agil-mod.webp);
-}
-
-.armor-mod {
-  display: block;
-  width: 403px;
-  height: 172px;
-  margin-left: auto;
-  margin-right: auto;
-  background-size: 100%;
-  border: 0;
-  background: url(../images/mother-instructions/armor-mod.webp);
-}
-
-.stress-mod {
-  display: block;
-  width: 400px;
-  height: 136px;
-  margin-left: auto;
-  margin-right: auto;
-  background-size: 100%;
-  border: 0;
-  background: url(../images/mother-instructions/stress-mod.webp);
-}
-
-.character-details {
-  display: block;
-  width: 300px;
-  height: 328px;
-  margin-left: auto;
-  margin-right: auto;
-  background-size: 100%;
-  border: 0;
-  background: url(../images/mother-instructions/character-details.webp);
-}
-
-.synthetic-details {
-  display: block;
-  width: 300px;
-  height: 380px;
-  margin-left: auto;
-  margin-right: auto;
-  background-size: 100%;
-  border: 0;
-  background: url(../images/mother-instructions/synthetic-details.webp);
-}
-
-.character-consumables {
-  display: block;
-  width: 153px;
-  height: 353px;
-  margin-left: auto;
-  margin-right: auto;
-  background-size: 100%;
-  border: 0;
-  background: url(../images/mother-instructions/character-consumables.webp);
-}
-
-.synthetic-consumables {
-  display: block;
-  width: 153px;
-  height: 322px;
-  margin-left: auto;
-  margin-right: auto;
-  background-size: 100%;
-  border: 0;
-  background: url(../images/mother-instructions/synthetic-consumables.webp);
-}
-
-.talent-agenda {
-  display: block;
-  width: 300px;
-  height: 260px;
-  margin-left: auto;
-  margin-right: auto;
-  background-size: 100%;
-  border: 0;
-  background: url(../images/mother-instructions/talent-agenda.webp);
-}
-
-.con-edit {
-  display: block;
-  width: 151px;
-  height: 109px;
-  margin-left: auto;
-  margin-right: auto;
-  background-size: 100%;
-  border: 0;
-  background: url(../images/mother-instructions/con-edit.webp);
-}
-
-.enc {
-  display: block;
-  width: 600px;
-  height: 71px;
-  margin-left: auto;
-  margin-right: auto;
-  background-size: 100%;
-  border: 0;
-  background: url(../images/mother-instructions/enc.webp);
-}
-
-.enc-warn {
-  display: block;
-  width: 462px;
-  height: 49px;
-  margin-left: auto;
-  margin-right: auto;
-  background-size: 100%;
-  border: 0;
-  background: url(../images/mother-instructions/enc-warn.webp);
-}
-
-.inv-inact {
-  display: block;
-  width: 600px;
-  height: 199px;
-  margin-left: auto;
-  margin-right: auto;
-  background-size: 100%;
-  border: 0;
-  background: url(../images/mother-instructions/inv-inact.webp);
-}
-
-.moskills {
-  display: block;
-  width: 300px;
-  height: 254px;
-  margin-left: auto;
-  margin-right: auto;
-  background-size: 100%;
-  border: 0;
-  background: url(../images/mother-instructions/skills.webp);
-}
-
-.creature-header {
-  display: block;
-  width: 500px;
-  height: 102px;
-  margin-left: auto;
-  margin-right: auto;
-  background-size: 100%;
-  border: 0;
-  background: url(../images/mother-instructions/creature-header.webp);
-}
-
-.creature-attack-dropdown {
-  display: block;
-  width: 600px;
-  height: 330px;
-  margin-left: auto;
-  margin-right: auto;
-  background-size: 100%;
-  border: 0;
-  background: url(../images/mother-instructions/creature-attack-dropdown.webp);
-}
-
-.acid-splash-popup {
-  display: block;
-  width: 400px;
-  height: 141px;
-  margin-left: auto;
-  margin-right: auto;
-  background-size: 100%;
-  border: 0;
-  background: url(../images/mother-instructions/acid-splash-popup.webp);
-}
-
-.chat-roll {
-  display: block;
-  width: 300px;
-  height: 188px;
-  background: url(../images/mother-instructions/chat-roll.webp);
-  margin-left: auto;
-  margin-right: auto;
-  background-size: 100%;
-  border: 0;
-}
-
-.radiation-roll {
-  display: block;
-  width: 240px;
-  height: 274px;
-  background: url(../images/mother-instructions/radiation-rolls.webp);
-  margin-left: auto;
-  margin-right: auto;
-  background-size: 100%;
-  border: 0;
-}
-
-.territories-general {
-  display: block;
-  width: 500px;
-  height: 498px;
-  background: url(../images/mother-instructions/territories-general.webp);
-  margin-left: auto;
-  margin-right: auto;
-  background-size: 100%;
-  border: 0;
-}
-
-.territories-systems {
-  display: block;
-  width: 500px;
-  height: 186px;
-  background: url(../images/mother-instructions/territories-systems.webp);
-  margin-left: auto;
-  margin-right: auto;
-  background-size: 100%;
-  border: 0;
-}
-
-.vehicle-general {
-  display: block;
-  width: 500px;
-  height: 342px;
-  background: url(../images/mother-instructions/vehicle-general.webp);
-  margin-left: auto;
-  margin-right: auto;
-  background-size: 100%;
-  border: 0;
-}
-
-.vehicle-inv {
-  display: block;
-  width: 500px;
-  height: 343px;
-  background: url(../images/mother-instructions/vehicle-inv.webp);
-  margin-left: auto;
-  margin-right: auto;
-  background-size: 100%;
-  border: 0;
-}
-
-.vehicle-crew {
-  display: block;
-  width: 500px;
-  height: 227px;
-  background: url(../images/mother-instructions/vehicle-crew.webp);
-  margin-left: auto;
-  margin-right: auto;
-  background-size: 100%;
-  border: 0;
-}
-
-.vehicle-crew-selector {
-  display: block;
-  width: 500px;
-  height: 227px;
-  margin-left: auto;
-  margin-right: auto;
-  background-size: 100%;
-  border: 0;
-  background: url(../images/mother-instructions/vehicle-crew-selector.webp);
-}
-
-.vehicle-fire-weapon {
-  display: block;
-  width: 403px;
-  height: 162px;
-  margin-left: auto;
-  margin-right: auto;
-  background-size: 100%;
-  border: 0;
-  background: url(../images/mother-instructions/vehicle-fire-weapon.webp);
-}
-
-.item-dropdown {
-  display: block;
-  width: 300px;
-  height: 263px;
-  background: url(../images/mother-instructions/item-dropdown.webp);
-  margin-left: auto;
-  margin-right: auto;
-  background-size: 100%;
-  border: 0;
-}
-
-.modifiers-img {
-  display: block;
-  width: 600px;
-  height: 417px;
-  background: url(../images/mother-instructions/modifiers-img.webp);
-  margin-left: auto;
-  margin-right: auto;
-  background-size: 100%;
-  border: 0;
-}
-
-.melee-img {
-  display: block;
-  width: 600px;
-  height: 417px;
-  background: url(../images/mother-instructions/melee-img.webp);
-  margin-left: auto;
-  margin-right: auto;
-  background-size: 100%;
-  border: 0;
-}
-
-.ranged-img {
-  display: block;
-  width: 600px;
-  height: 417px;
-  background: url(../images/mother-instructions/ranged-img.webp);
-  margin-left: auto;
-  margin-right: auto;
-  background-size: 100%;
-  border: 0;
-}
-
-.armor-img {
-  display: block;
-  width: 600px;
-  height: 415px;
-  background: url(../images/mother-instructions/armor-img.webp);
-  margin-left: auto;
-  margin-right: auto;
-  background-size: 100%;
-  border: 0;
-}
-
-.planet-system-img {
-  display: block;
-  width: 600px;
-  height: 562px;
-  background: url(../images/mother-instructions/planet-system-img.webp);
-  margin-left: auto;
-  margin-right: auto;
-  background-size: 100%;
-  border: 0;
-}
-
-.initiative-roll {
-  display: block;
-  width: 300px;
-  height: 277px;
-  background: url(../images/mother-instructions/initiative-roll.webp);
-  margin-left: auto;
-  margin-right: auto;
-  background-size: 100%;
-  border: 0;
-}
-
-.clone-actor {
-  display: inline-block;
-  width: 200px;
-  height: 143px;
-  background: url(../images/mother-instructions/clone-actor.webp);
-  margin-left: 25%;
-  margin-right: auto;
-  background-size: 100%;
-  border: 0;
-}
-
-.roll-clone {
-  display: inline-block;
-  width: 200px;
-  height: 207px;
-  background: url(../images/mother-instructions/roll-clone.webp);
-  margin-left: auto;
-  margin-right: auto;
-  background-size: 100%;
-  border: 0;
-}
-
-.init-chat-norm {
-  display: block;
-  width: 200px;
-  height: 388px;
-  background: url(../images/mother-instructions/init-chat-norm.webp);
-  margin-left: auto;
-  margin-right: auto;
-  background-size: 100%;
-  border: 0;
-}
-
-.init-chat-cards {
-  display: block;
-  width: 200px;
-  height: 378px;
-  background: url(../images/mother-instructions/init-chat-cards.webp);
-  margin-left: auto;
-  margin-right: auto;
-  background-size: 100%;
-  border: 0;
-}
-
-.gm-settings {
-  display: block;
-  width: 500px;
-  height: 491px;
-  background: url(../images/mother-instructions/gm-settings.webp);
-  margin-left: auto;
-  margin-right: auto;
-  background-size: 100%;
-  border: 0;
-}
-
-.player-settings {
-  display: block;
-  width: 500px;
-  height: 301px;
-  background: url(../images/mother-instructions/player-settings.webp);
-  margin-left: auto;
-  margin-right: auto;
-  background-size: 100%;
-  border: 0;
-}
-
-.style-settings {
-  display: block;
-  width: 400px;
-  height: 377px;
-  background: url(../images/mother-instructions/style-settings.webp);
-  margin-left: auto;
-  margin-right: auto;
-  background-size: 100%;
-  border: 0;
-}
-
-.style-button-settings {
-  display: block;
-  width: 300px;
-  height: 161px;
-  background: url(../images/mother-instructions/style-button-settings.webp);
-  margin-left: auto;
-  margin-right: auto;
-  background-size: 100%;
-  border: 0;
-}
-
-.font-picker-img {
-  display: inline-block;
-  width: 300px;
-  height: 272px;
-  background: url(../images/mother-instructions/font-picker-img.webp);
-  margin-left: 5%;
-  margin-right: auto;
-  background-size: 100%;
-  border: 0;
-}
-
-.colour-picker-img {
-  display: inline-block;
-  width: 300px;
-  height: 206px;
-  background: url(../images/mother-instructions/colour-picker-img.webp);
-  margin-left: auto;
-  margin-right: auto;
-  background-size: 100%;
-  border: 0;
-}
-
-.character-token {
-  display: block;
-  width: 230px;
-  height: 234px;
-  background: url(../images/mother-instructions/character-token.webp);
-  margin-left: auto;
-  margin-right: auto;
-  background-size: 100%;
-  border: 0;
-}
-
-.creature-token {
-  display: block;
-  width: 230px;
-  height: 235px;
-  background: url(../images/mother-instructions/creature-token.webp);
-  margin-left: auto;
-  margin-right: auto;
-  background-size: 100%;
-  border: 0;
-}
-
-.mpush1 {
-  display: block;
-  width: 300px;
-  height: 241px;
-  background: url(../images/mother-instructions/mpush1.webp);
-  margin-left: auto;
-  margin-right: auto;
-  background-size: 100%;
-  border: 0;
-}
-
-.mpush2 {
-  display: block;
-  width: 300px;
-  height: 340px;
-  background: url(../images/mother-instructions/mpush2.webp);
-  margin-left: auto;
-  margin-right: auto;
-  background-size: 100%;
-  border: 0;
-}
-
-.mpush3 {
-  display: block;
-  width: 300px;
-  height: 297px;
-  background: url(../images/mother-instructions/mpush3.webp);
-  margin-left: auto;
-  margin-right: auto;
-  background-size: 100%;
-  border: 0;
-}
-
-.pwr-supply {
-  display: block;
-  width: 600px;
-  height: 134px;
-  margin-left: auto;
-  margin-right: auto;
-  background-size: 100%;
-  border: 0;
-  background: url(../images/mother-instructions/power.webp);
-}
-
-.synth-hum {
-  display: block;
-  width: 153px;
-  height: 87px;
-  margin-left: auto;
-  margin-right: auto;
-  background-size: 100%;
-  border: 0;
-  background: url(../images/mother-instructions/synth-hum.webp);
-}
-
-.inventory-tab-img {
-  display: block;
-  width: 600px;
-  height: 435px;
-  background: url(../images/mother-instructions/inventory-tab.webp);
-  margin-left: auto;
-  margin-right: auto;
-  background-size: 100%;
-  border: 0;
-}
-
-.inv-context-menu-img {
-  display: block;
-  width: 151px;
-  height: 70px;
-  background: url(../images/mother-instructions/inv-context-menu.webp);
-  margin-left: auto;
-  margin-right: auto;
-  background-size: 100%;
-  border: 0;
-}
-
-.status-icons-img {
-  display: block;
-  width: 230px;
-  height: 229px;
-  background: url(../images/mother-instructions/status-icons.webp);
-  margin-left: auto;
-  margin-right: auto;
-  background-size: 100%;
-  border: 0;
-}
-
-.enc-icon-img {
-  display: block;
-  width: 230px;
-  height: 207px;
-  background: url(../images/mother-instructions/enc-icon.webp);
-  margin-left: auto;
-  margin-right: auto;
-  background-size: 100%;
-  border: 0;
-}
-
-.spaceship-sheet-img {
-  display: block;
-  width: 497px;
-  height: 353px;
-  margin-left: auto;
-  margin-right: auto;
-  background-size: 100%;
-  border: 0;
-  background: url(../images/mother-instructions/spaceship-modules.webp);
-}
-
-.spaceship-header1 {
-  display: block;
-  width: 402px;
-  height: 632px;
-  margin-left: auto;
-  margin-right: auto;
-  background-size: 100%;
-  border: 0;
-  background: url(../images/mother-instructions/spaceship-header1.webp);
-}
-
-.spaceship-modules {
-  display: block;
-  width: 497px;
-  height: 353px;
-  margin-left: auto;
-  margin-right: auto;
-  background-size: 100%;
-  border: 0;
-  background: url(../images/mother-instructions/spaceship-sheet-img.webp);
-}
-
-.spaceship-comtech {
-  display: block;
-  width: 395px;
-  height: 262px;
-  background: url(../images/mother-instructions/spaceship-comtech.webp);
-  margin-left: auto;
-  margin-right: auto;
-  background-size: 100%;
-  border: 0;
-}
-
 .grid {
   display: grid;
   grid-column: span 2/span 2;
@@ -4346,186 +3666,6 @@ button:focus {
   flex: 4;
 }
 
-.ALIENRPG.actor .encumbrance {
-  background: hsla(0, 0%, 0%, 0.1);
-  height: 12px;
-  margin-top: 5px;
-  border: 1px solid hsl(0, 0%, 7%);
-  border-radius: 3px;
-  position: relative;
-  width: calc(100% - 20px);
-}
-
-.ALIENRPG.actor .encumbrance .encumbrance-bar {
-  position: absolute;
-  top: 1px;
-  left: 1px;
-  background: var(--aliengreen);
-  height: 8px;
-  border: 1px solid hsl(30, 32%, 33%);
-  border-radius: 3px;
-}
-
-.ALIENRPG.actor .encumbrance .encumbrance-label {
-  position: absolute;
-  top: -3px;
-  height: 16px;
-  font-size: 16px;
-  line-height: 16px;
-  color: hsl(0, 0%, 0%);
-  background: hsla(0, 0%, 100%, 0.4);
-  padding: 0 3px;
-}
-
-.ALIENRPG.actor .encumbrance .encumbrance-breakpoint {
-  position: absolute;
-  left: 50%;
-}
-
-.ALIENRPG.actor .encumbrance .arrow-up {
-  bottom: 0;
-  width: 0;
-  height: 0;
-  border-left: 4px solid transparent;
-  border-right: 4px solid transparent;
-  border-bottom: 4px solid hsl(0, 0%, 40%);
-}
-
-.ALIENRPG.actor .encumbrance .arrow-down {
-  top: 0;
-  width: 0;
-  height: 0;
-  border-left: 4px solid transparent;
-  border-right: 4px solid transparent;
-  border-top: 4px solid hsl(0, 0%, 40%);
-}
-
-.ALIENRPG.actor .encumbrance.encumbered .arrow-up {
-  border-bottom: 4px solid hsl(0, 0%, 100%);
-}
-
-.ALIENRPG.actor .encumbrance.encumbered .arrow-down {
-  border-top: 4px solid hsl(0, 0%, 100%);
-}
-
-.ALIENRPG.actor .encumbrance.encumbered .encumbrance-bar {
-  position: absolute;
-  top: 1px;
-  left: 1px;
-  background: hsl(7, 100%, 50%);
-  height: 8px;
-  border: 1px solid hsl(66, 75%, 45%);
-  border-radius: 3px;
-}
-
-/* @group Blink */
-.blink {
-  animation: blink 2s linear infinite;
-}
-@keyframes blink {
-  0% {
-    opacity: 1;
-  }
-  50% {
-    opacity: 1;
-  }
-  50.01% {
-    opacity: 0;
-  }
-  100% {
-    opacity: 0;
-  }
-}
-/* @end */
-.ALIENRPG #rcorners {
-  border-radius: 15px;
-  background-color: #c7d9c4;
-  background-position: left top;
-  padding: 6px;
-  box-shadow: -10px 9px 9px #666666;
-  border: 3px black;
-  border-style: double;
-}
-
-/* class applies to select element itself, not a wrapper element */
-.select-css {
-  display: block;
-  font-size: 15px;
-  font-family: var(--alienfont);
-  font-weight: 700;
-  color: var(--aliengreen);
-  line-height: 15px;
-  width: 100%;
-  max-width: 90%; /* useful when width is set to anything other than 100% */
-  box-sizing: border-box;
-  margin: 0;
-  border: 1px solid var(--aliengreen);
-  box-shadow: 0 1px 0 1px var(--black);
-  border-radius: 0.5em;
-  -moz-appearance: none;
-  -webkit-appearance: none;
-  appearance: none;
-  height: 25px;
-  /* note: bg image below uses 2 urls. The first is an svg data uri for the arrow icon, and the second is the gradient. 
-  	for the icon, if you want to change the color, be sure to use `%23` instead of `#`, since it's a url. You can also swap in a different svg icon or an external image reference
-
-  */
-  background-image: url(../images/downarrow.webp);
-  background-repeat: no-repeat, repeat;
-  /* arrow icon position (1em from the right, 50% vertical) , then gradient position*/
-  background-position: right 0.7em top 50%, 0 0;
-  /* icon size, then gradient */
-  background-size: 1em auto, 100%;
-}
-
-/* Hide arrow icon in IE browsers */
-.select-css::-ms-expand {
-  display: none;
-}
-
-/* Hover style */
-.select-css:hover {
-  color: inherit;
-}
-
-/* Focus style */
-.select-css:focus {
-  color: inherit;
-  /* It'd be nice to use -webkit-focus-ring-color here but it doesn't work on box-shadow */
-  box-shadow: 0 0 1px 1px var(--aliengreen);
-  box-shadow: 0 0 0 1px -moz-mac-focusring var(--aliengreen);
-  color: var(--aliengreen);
-  outline: none;
-  background-color: var(--black);
-}
-
-/* Set options to normal weight */
-.select-css option {
-  font-weight: normal;
-  background: var(--black);
-}
-
-/* Support for rtl text, explicit support for Arabic and Hebrew */
-*[dir=rtl] .select-css,
-:root:lang(ar) .select-css,
-:root:lang(iw) .select-css {
-  background-position: left 0.7em top 50%, 0 0;
-  padding: 0.6em 0.8em 0.5em 1.4em;
-}
-
-/* Disabled styles */
-.select-css:disabled,
-.select-css[aria-disabled=true] {
-  color: var(--aliengreen);
-  background-image: url(../images/downarrow.webp);
-  background-repeat: no-repeat, repeat;
-}
-
-.select-css:disabled:hover,
-.select-css[aria-disabled=true] {
-  border-color: hsl(0, 0%, 67%);
-}
-
 /*
 	Original Sheet by Paul Watson
 
@@ -4941,6 +4081,14 @@ combobox:focus {
   border: 0;
 }
 
+:root {
+  --spacing-s: clamp(0.875rem, 0.8533rem + 0.1087vw, 0.9375rem);
+  --spacing-m: clamp(1.6875rem, 1.6223rem + 0.3261vw, 1.875rem);
+  --spacing-l: clamp(2.25rem, 2.163rem + 0.4348vw, 2.5rem);
+  --font-size-s: clamp(0.7813rem, 0.7747rem + 0.0326vw, 0.8rem);
+  --font-size-l: clamp(1.35rem, 1.2761rem + 0.3696vw, 1.5625rem);
+}
+
 /* .journal-sheet form { */
 .sheet.journal-entry .journal-entry-content {
   background: #000;
@@ -5319,13 +4467,15 @@ combobox:focus {
 
 .evbigtable {
   width: 99%;
-  border-style: double;
   margin-left: auto;
   margin-right: auto;
   padding-top: 0;
   padding-bottom: 0;
   border-left: none;
   border-right: none;
+  background-color: none;
+  border-style: none;
+  color: hsl(175, 91%, 22%);
 }
 
 .evbigtable tr:nth-child(even) {
@@ -5391,52 +4541,6 @@ combobox:focus {
   left: 50%;
   text-align: justify;
   /* background: rgb(174, 174, 110); */
-}
-
-.alienrpg .heading {
-  color: var(--aliengreen);
-  font-size: 28px;
-  border-bottom: 2px solid var(--color-underline-header);
-}
-
-.evheading {
-  color: var(--alientextjournal);
-  font-weight: bold;
-  font-size: 28px;
-  border-bottom: 2px solid hsl(175, 91%, 22%);
-}
-
-.heading2 {
-  text-align: center;
-  color: var(--aliengreen);
-  /* font-size: x-large; */
-}
-
-.heading3 {
-  color: var(--aliengreen);
-}
-
-.alienrpg .evchapterheading {
-  font-weight: 900;
-  font-size: 28px;
-  border-bottom: 8px solid black;
-}
-
-.evsystemheading {
-  color: var(--alientextjournal);
-  font-weight: 900;
-  font-size: 28px;
-  border-bottom: 3px solid black;
-}
-
-.evheading2 {
-  text-align: center;
-  color: var(--aliengreen);
-  /* font-size: x-large; */
-}
-
-.evheading3 {
-  color: var(--aliengreen);
 }
 
 .imagecontainer {
@@ -5575,6 +4679,26 @@ combobox:focus {
   border: 0;
 }
 
+.opensymbol {
+  display: inline-block;
+  background-image: url("../images/icons/open.webp");
+  width: 36px;
+  height: 35px;
+  vertical-align: middle;
+  background-size: 36px;
+  border: 0;
+}
+
+.clutteredsymbol {
+  display: inline-block;
+  background-image: url("../images/icons/cluttered.webp");
+  width: 36px;
+  height: 35px;
+  vertical-align: middle;
+  background-size: 36px;
+  border: 0;
+}
+
 .datebox {
   width: 36px;
   height: 35px;
@@ -5689,22 +4813,6 @@ table td {
   width: 100%;
   text-align: center;
   bottom: 30px;
-}
-
-.evolvedpage {
-  margin-left: 10px;
-  margin-right: 10px;
-  padding-bottom: 20px;
-}
-
-.evolvedsubheading {
-  color: var(--alientextjournal);
-  font-weight: bold;
-}
-
-.evolvedlinestart {
-  color: hsl(175, 68%, 37%);
-  font-weight: bold;
 }
 
 ul .liststyle {
@@ -5824,14 +4932,6 @@ ul .nostyle {
   margin: -12px 0px 51px 58px;
 }
 
-:root {
-  --spacing-s: clamp(0.875rem, 0.8533rem + 0.1087vw, 0.9375rem);
-  --spacing-m: clamp(1.6875rem, 1.6223rem + 0.3261vw, 1.875rem);
-  --spacing-l: clamp(2.25rem, 2.163rem + 0.4348vw, 2.5rem);
-  --font-size-s: clamp(0.7813rem, 0.7747rem + 0.0326vw, 0.8rem);
-  --font-size-l: clamp(1.35rem, 1.2761rem + 0.3696vw, 1.5625rem);
-}
-
 .exampleBlockCenter {
   margin-block-end: var(--spacing-l);
   margin-inline: var(--spacing-m);
@@ -5891,6 +4991,7 @@ ul .nostyle {
 
 .evscol1 {
   width: 16%;
+  padding-left: 10px;
 }
 
 .evscol2 {
@@ -5983,6 +5084,84 @@ ul .nostyle {
   border-left: 2px solid hsl(175, 91%, 22%);
   border-right: 2px solid hsl(175, 91%, 22%);
   border-bottom-right-radius: 20px;
+}
+
+.whitehead {
+  color: white;
+}
+
+.evolvedpage {
+  margin-left: 10px;
+  margin-right: 10px;
+  padding-bottom: 20px;
+}
+
+.evolvedsubheading {
+  color: var(--alientextjournal);
+  font-weight: bold;
+}
+
+.evolvedlinestart {
+  color: hsl(175, 68%, 37%);
+  font-weight: bold;
+}
+
+.heading {
+  color: var(--aliengreen);
+  font-size: 28px;
+  border-bottom: 2px solid var(--color-underline-header);
+}
+
+.evheading {
+  color: var(--alientextjournal);
+  font-weight: bold;
+  font-size: 28px;
+  border-bottom: 2px solid hsl(175, 91%, 22%);
+}
+
+.heading2 {
+  text-align: center;
+  color: var(--aliengreen);
+  /* font-size: x-large; */
+}
+
+.heading3 {
+  color: var(--aliengreen);
+}
+
+.evchapterheading {
+  font-weight: 900;
+  font-size: 28px;
+  border-bottom: 8px solid black;
+}
+
+.evsystemheading {
+  color: var(--alientextjournal);
+  font-weight: 900;
+  font-size: 28px;
+  border-bottom: 3px solid black;
+}
+
+.evheading2 {
+  text-align: center;
+  color: var(--aliengreen);
+  /* font-size: x-large; */
+}
+
+.evheading3 {
+  color: var(--aliengreen);
+}
+
+.evcaption {
+  background-color: white;
+  font-size: larger;
+  font-weight: bold;
+  border-bottom: 4px double hsl(175, 91%, 22%);
+  border-top: 4px double hsl(175, 91%, 22%);
+}
+
+.evindent {
+  padding-left: 20px;
 }
 
 input[type=checkbox]::before {
@@ -6399,6 +5578,850 @@ input[type=checkbox]::before {
 }
 .alienrpg .biog-full img {
   display: block;
+}
+.alienrpg :root {
+  --aliengreen: hsl(84, 100%, 59%);
+  --aliendarkergreen: hsl(141, 60%, 40%);
+  --alienitemselect: hsl(70, 80%, 74%);
+  --alienoddtab: hsl(72, 29%, 7%);
+  --blue: hsl(224, 75%, 62%);
+  --black: hsl(0, 0%, 0%);
+  --white: hsl(0, 0%, 100%);
+  --alientextjournal: hsl(187, 52%, 80%);
+  --journalback: url(../images/mother-instructions/indbackground2.png);
+  --evolvedjournalback: hsl(0, 0%, 0%);
+  --chatbackground: url(../images/IndBackground3.png);
+  --alienchatfont: "Blinker", sans-serif;
+  --alienchatwhite: hsl(0, 0%, 100%);
+  --alienchatred: hsl(0, 100%, 50%);
+  --alienchatredshadow: hsl(0, 0%, 90%);
+  --alienchatblue: hsl(240deg 42% 72%);
+  --alienchatlightblue: hsl(120, 97%, 41%);
+  --alienchatlightgreen: hsl(120, 97%, 41%);
+  --alienchatgoldenrod: hsl(43, 74%, 49%);
+  --table-row-color-even: hsl(43, 74%, 49%);
+  --color-underline-header: hsl(12, 62%, 29%);
+}
+.alienrpg .encumbrance {
+  background: hsla(0, 0%, 0%, 0.1);
+  height: 12px;
+  margin-top: 5px;
+  border: 1px solid hsl(0, 0%, 7%);
+  border-radius: 3px;
+  position: relative;
+  width: calc(100% - 20px);
+}
+.alienrpg .encumbrance .encumbrance-bar {
+  position: absolute;
+  top: 1px;
+  left: 1px;
+  background: var(--aliengreen);
+  height: 8px;
+  border: 1px solid hsl(30, 32%, 33%);
+  border-radius: 3px;
+}
+.alienrpg .encumbrance .encumbrance-label {
+  position: absolute;
+  top: -3px;
+  height: 16px;
+  font-size: 16px;
+  line-height: 16px;
+  color: hsl(0, 0%, 0%);
+  background: hsla(0, 0%, 100%, 0.4);
+  padding: 0 3px;
+}
+.alienrpg .encumbrance .encumbrance-breakpoint {
+  position: absolute;
+  left: 50%;
+}
+.alienrpg .encumbrance .arrow-up {
+  bottom: 0;
+  width: 0;
+  height: 0;
+  border-left: 4px solid transparent;
+  border-right: 4px solid transparent;
+  border-bottom: 4px solid hsl(0, 0%, 40%);
+}
+.alienrpg .encumbrance .arrow-down {
+  top: 0;
+  width: 0;
+  height: 0;
+  border-left: 4px solid transparent;
+  border-right: 4px solid transparent;
+  border-top: 4px solid hsl(0, 0%, 40%);
+}
+.alienrpg .encumbrance.encumbered .arrow-up {
+  border-bottom: 4px solid hsl(0, 0%, 100%);
+}
+.alienrpg .encumbrance.encumbered .arrow-down {
+  border-top: 4px solid hsl(0, 0%, 100%);
+}
+.alienrpg .encumbrance.encumbered .encumbrance-bar {
+  position: absolute;
+  top: 1px;
+  left: 1px;
+  background: hsl(7, 100%, 50%);
+  height: 8px;
+  border: 1px solid hsl(66, 75%, 45%);
+  border-radius: 3px;
+}
+.alienrpg {
+  /* @group Blink */
+}
+.alienrpg .blink {
+  animation: blink 2s linear infinite;
+}
+@keyframes blink {
+  0% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 1;
+  }
+  50.01% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+.alienrpg {
+  /* @end */
+}
+.alienrpg .ALIENRPG #rcorners {
+  border-radius: 15px;
+  background-color: #c7d9c4;
+  background-position: left top;
+  padding: 6px;
+  box-shadow: -10px 9px 9px #666666;
+  border: 3px black;
+  border-style: double;
+}
+.alienrpg .spanner-icon {
+  display: inline-block;
+  width: 30px;
+  height: 25px;
+  padding: 0px;
+  margin: 1px;
+  background: url(../images/mother-instructions/spanner-icon.webp);
+}
+.alienrpg .character-sheet-img {
+  display: block;
+  width: 464px;
+  height: 500px;
+  margin-left: auto;
+  margin-right: auto;
+  background-size: 100%;
+  border: 0;
+  background: url(../images/mother-instructions/character-sheet-img.webp);
+}
+.alienrpg .creature-sheet-img {
+  display: block;
+  width: 500px;
+  height: 477px;
+  margin-left: auto;
+  margin-right: auto;
+  background-size: 100%;
+  border: 0;
+  background: url(../images/mother-instructions/creature-sheet-img.webp);
+}
+.alienrpg .character-header {
+  display: block;
+  width: 500px;
+  height: 152px;
+  margin-left: auto;
+  margin-right: auto;
+  background-size: 100%;
+  border: 0;
+  background: url(../images/mother-instructions/character-header.webp);
+}
+.alienrpg .synthetic-header {
+  display: block;
+  width: 500px;
+  height: 155px;
+  margin-left: auto;
+  margin-right: auto;
+  background-size: 100%;
+  border: 0;
+  background: url(../images/mother-instructions/synthetic-header.webp);
+}
+.alienrpg .agil-mod {
+  display: block;
+  width: 403px;
+  height: 162px;
+  margin-left: auto;
+  margin-right: auto;
+  background-size: 100%;
+  border: 0;
+  background: url(../images/mother-instructions/agil-mod.webp);
+}
+.alienrpg .armor-mod {
+  display: block;
+  width: 403px;
+  height: 172px;
+  margin-left: auto;
+  margin-right: auto;
+  background-size: 100%;
+  border: 0;
+  background: url(../images/mother-instructions/armor-mod.webp);
+}
+.alienrpg .stress-mod {
+  display: block;
+  width: 400px;
+  height: 136px;
+  margin-left: auto;
+  margin-right: auto;
+  background-size: 100%;
+  border: 0;
+  background: url(../images/mother-instructions/stress-mod.webp);
+}
+.alienrpg .character-details {
+  display: block;
+  width: 300px;
+  height: 328px;
+  margin-left: auto;
+  margin-right: auto;
+  background-size: 100%;
+  border: 0;
+  background: url(../images/mother-instructions/character-details.webp);
+}
+.alienrpg .synthetic-details {
+  display: block;
+  width: 300px;
+  height: 380px;
+  margin-left: auto;
+  margin-right: auto;
+  background-size: 100%;
+  border: 0;
+  background: url(../images/mother-instructions/synthetic-details.webp);
+}
+.alienrpg .character-consumables {
+  display: block;
+  width: 153px;
+  height: 353px;
+  margin-left: auto;
+  margin-right: auto;
+  background-size: 100%;
+  border: 0;
+  background: url(../images/mother-instructions/character-consumables.webp);
+}
+.alienrpg .synthetic-consumables {
+  display: block;
+  width: 153px;
+  height: 322px;
+  margin-left: auto;
+  margin-right: auto;
+  background-size: 100%;
+  border: 0;
+  background: url(../images/mother-instructions/synthetic-consumables.webp);
+}
+.alienrpg .talent-agenda {
+  display: block;
+  width: 300px;
+  height: 260px;
+  margin-left: auto;
+  margin-right: auto;
+  background-size: 100%;
+  border: 0;
+  background: url(../images/mother-instructions/talent-agenda.webp);
+}
+.alienrpg .con-edit {
+  display: block;
+  width: 151px;
+  height: 109px;
+  margin-left: auto;
+  margin-right: auto;
+  background-size: 100%;
+  border: 0;
+  background: url(../images/mother-instructions/con-edit.webp);
+}
+.alienrpg .enc {
+  display: block;
+  width: 600px;
+  height: 71px;
+  margin-left: auto;
+  margin-right: auto;
+  background-size: 100%;
+  border: 0;
+  background: url(../images/mother-instructions/enc.webp);
+}
+.alienrpg .enc-warn {
+  display: block;
+  width: 462px;
+  height: 49px;
+  margin-left: auto;
+  margin-right: auto;
+  background-size: 100%;
+  border: 0;
+  background: url(../images/mother-instructions/enc-warn.webp);
+}
+.alienrpg .inv-inact {
+  display: block;
+  width: 600px;
+  height: 199px;
+  margin-left: auto;
+  margin-right: auto;
+  background-size: 100%;
+  border: 0;
+  background: url(../images/mother-instructions/inv-inact.webp);
+}
+.alienrpg .moskills {
+  display: block;
+  width: 300px;
+  height: 254px;
+  margin-left: auto;
+  margin-right: auto;
+  background-size: 100%;
+  border: 0;
+  background: url(../images/mother-instructions/skills.webp);
+}
+.alienrpg .creature-header {
+  display: block;
+  width: 500px;
+  height: 102px;
+  margin-left: auto;
+  margin-right: auto;
+  background-size: 100%;
+  border: 0;
+  background: url(../images/mother-instructions/creature-header.webp);
+}
+.alienrpg .creature-attack-dropdown {
+  display: block;
+  width: 600px;
+  height: 330px;
+  margin-left: auto;
+  margin-right: auto;
+  background-size: 100%;
+  border: 0;
+  background: url(../images/mother-instructions/creature-attack-dropdown.webp);
+}
+.alienrpg .acid-splash-popup {
+  display: block;
+  width: 400px;
+  height: 141px;
+  margin-left: auto;
+  margin-right: auto;
+  background-size: 100%;
+  border: 0;
+  background: url(../images/mother-instructions/acid-splash-popup.webp);
+}
+.alienrpg .chat-roll {
+  display: block;
+  width: 300px;
+  height: 188px;
+  background: url(../images/mother-instructions/chat-roll.webp);
+  margin-left: auto;
+  margin-right: auto;
+  background-size: 100%;
+  border: 0;
+}
+.alienrpg .radiation-roll {
+  display: block;
+  width: 240px;
+  height: 274px;
+  background: url(../images/mother-instructions/radiation-rolls.webp);
+  margin-left: auto;
+  margin-right: auto;
+  background-size: 100%;
+  border: 0;
+}
+.alienrpg .territories-general {
+  display: block;
+  width: 500px;
+  height: 498px;
+  background: url(../images/mother-instructions/territories-general.webp);
+  margin-left: auto;
+  margin-right: auto;
+  background-size: 100%;
+  border: 0;
+}
+.alienrpg .territories-systems {
+  display: block;
+  width: 500px;
+  height: 186px;
+  background: url(../images/mother-instructions/territories-systems.webp);
+  margin-left: auto;
+  margin-right: auto;
+  background-size: 100%;
+  border: 0;
+}
+.alienrpg .vehicle-general {
+  display: block;
+  width: 500px;
+  height: 342px;
+  background: url(../images/mother-instructions/vehicle-general.webp);
+  margin-left: auto;
+  margin-right: auto;
+  background-size: 100%;
+  border: 0;
+}
+.alienrpg .vehicle-inv {
+  display: block;
+  width: 500px;
+  height: 343px;
+  background: url(../images/mother-instructions/vehicle-inv.webp);
+  margin-left: auto;
+  margin-right: auto;
+  background-size: 100%;
+  border: 0;
+}
+.alienrpg .vehicle-crew {
+  display: block;
+  width: 500px;
+  height: 227px;
+  background: url(../images/mother-instructions/vehicle-crew.webp);
+  margin-left: auto;
+  margin-right: auto;
+  background-size: 100%;
+  border: 0;
+}
+.alienrpg .vehicle-crew-selector {
+  display: block;
+  width: 500px;
+  height: 227px;
+  margin-left: auto;
+  margin-right: auto;
+  background-size: 100%;
+  border: 0;
+  background: url(../images/mother-instructions/vehicle-crew-selector.webp);
+}
+.alienrpg .vehicle-fire-weapon {
+  display: block;
+  width: 403px;
+  height: 162px;
+  margin-left: auto;
+  margin-right: auto;
+  background-size: 100%;
+  border: 0;
+  background: url(../images/mother-instructions/vehicle-fire-weapon.webp);
+}
+.alienrpg .item-dropdown {
+  display: block;
+  width: 300px;
+  height: 263px;
+  background: url(../images/mother-instructions/item-dropdown.webp);
+  margin-left: auto;
+  margin-right: auto;
+  background-size: 100%;
+  border: 0;
+}
+.alienrpg .modifiers-img {
+  display: block;
+  width: 600px;
+  height: 417px;
+  background: url(../images/mother-instructions/modifiers-img.webp);
+  margin-left: auto;
+  margin-right: auto;
+  background-size: 100%;
+  border: 0;
+}
+.alienrpg .melee-img {
+  display: block;
+  width: 600px;
+  height: 417px;
+  background: url(../images/mother-instructions/melee-img.webp);
+  margin-left: auto;
+  margin-right: auto;
+  background-size: 100%;
+  border: 0;
+}
+.alienrpg .ranged-img {
+  display: block;
+  width: 600px;
+  height: 417px;
+  background: url(../images/mother-instructions/ranged-img.webp);
+  margin-left: auto;
+  margin-right: auto;
+  background-size: 100%;
+  border: 0;
+}
+.alienrpg .armor-img {
+  display: block;
+  width: 600px;
+  height: 415px;
+  background: url(../images/mother-instructions/armor-img.webp);
+  margin-left: auto;
+  margin-right: auto;
+  background-size: 100%;
+  border: 0;
+}
+.alienrpg .planet-system-img {
+  display: block;
+  width: 600px;
+  height: 562px;
+  background: url(../images/mother-instructions/planet-system-img.webp);
+  margin-left: auto;
+  margin-right: auto;
+  background-size: 100%;
+  border: 0;
+}
+.alienrpg .initiative-roll {
+  display: block;
+  width: 300px;
+  height: 277px;
+  background: url(../images/mother-instructions/initiative-roll.webp);
+  margin-left: auto;
+  margin-right: auto;
+  background-size: 100%;
+  border: 0;
+}
+.alienrpg .clone-actor {
+  display: inline-block;
+  width: 200px;
+  height: 143px;
+  background: url(../images/mother-instructions/clone-actor.webp);
+  margin-left: 25%;
+  margin-right: auto;
+  background-size: 100%;
+  border: 0;
+}
+.alienrpg .roll-clone {
+  display: inline-block;
+  width: 200px;
+  height: 207px;
+  background: url(../images/mother-instructions/roll-clone.webp);
+  margin-left: auto;
+  margin-right: auto;
+  background-size: 100%;
+  border: 0;
+}
+.alienrpg .init-chat-norm {
+  display: block;
+  width: 200px;
+  height: 388px;
+  background: url(../images/mother-instructions/init-chat-norm.webp);
+  margin-left: auto;
+  margin-right: auto;
+  background-size: 100%;
+  border: 0;
+}
+.alienrpg .init-chat-cards {
+  display: block;
+  width: 200px;
+  height: 378px;
+  background: url(../images/mother-instructions/init-chat-cards.webp);
+  margin-left: auto;
+  margin-right: auto;
+  background-size: 100%;
+  border: 0;
+}
+.alienrpg .gm-settings {
+  display: block;
+  width: 500px;
+  height: 491px;
+  background: url(../images/mother-instructions/gm-settings.webp);
+  margin-left: auto;
+  margin-right: auto;
+  background-size: 100%;
+  border: 0;
+}
+.alienrpg .player-settings {
+  display: block;
+  width: 500px;
+  height: 301px;
+  background: url(../images/mother-instructions/player-settings.webp);
+  margin-left: auto;
+  margin-right: auto;
+  background-size: 100%;
+  border: 0;
+}
+.alienrpg .style-settings {
+  display: block;
+  width: 400px;
+  height: 377px;
+  background: url(../images/mother-instructions/style-settings.webp);
+  margin-left: auto;
+  margin-right: auto;
+  background-size: 100%;
+  border: 0;
+}
+.alienrpg .style-button-settings {
+  display: block;
+  width: 300px;
+  height: 161px;
+  background: url(../images/mother-instructions/style-button-settings.webp);
+  margin-left: auto;
+  margin-right: auto;
+  background-size: 100%;
+  border: 0;
+}
+.alienrpg .font-picker-img {
+  display: inline-block;
+  width: 300px;
+  height: 272px;
+  background: url(../images/mother-instructions/font-picker-img.webp);
+  margin-left: 5%;
+  margin-right: auto;
+  background-size: 100%;
+  border: 0;
+}
+.alienrpg .colour-picker-img {
+  display: inline-block;
+  width: 300px;
+  height: 206px;
+  background: url(../images/mother-instructions/colour-picker-img.webp);
+  margin-left: auto;
+  margin-right: auto;
+  background-size: 100%;
+  border: 0;
+}
+.alienrpg .character-token {
+  display: block;
+  width: 230px;
+  height: 234px;
+  background: url(../images/mother-instructions/character-token.webp);
+  margin-left: auto;
+  margin-right: auto;
+  background-size: 100%;
+  border: 0;
+}
+.alienrpg .creature-token {
+  display: block;
+  width: 230px;
+  height: 235px;
+  background: url(../images/mother-instructions/creature-token.webp);
+  margin-left: auto;
+  margin-right: auto;
+  background-size: 100%;
+  border: 0;
+}
+.alienrpg .mpush1 {
+  display: block;
+  width: 300px;
+  height: 241px;
+  background: url(../images/mother-instructions/mpush1.webp);
+  margin-left: auto;
+  margin-right: auto;
+  background-size: 100%;
+  border: 0;
+}
+.alienrpg .mpush2 {
+  display: block;
+  width: 300px;
+  height: 340px;
+  background: url(../images/mother-instructions/mpush2.webp);
+  margin-left: auto;
+  margin-right: auto;
+  background-size: 100%;
+  border: 0;
+}
+.alienrpg .mpush3 {
+  display: block;
+  width: 300px;
+  height: 297px;
+  background: url(../images/mother-instructions/mpush3.webp);
+  margin-left: auto;
+  margin-right: auto;
+  background-size: 100%;
+  border: 0;
+}
+.alienrpg .pwr-supply {
+  display: block;
+  width: 600px;
+  height: 134px;
+  margin-left: auto;
+  margin-right: auto;
+  background-size: 100%;
+  border: 0;
+  background: url(../images/mother-instructions/power.webp);
+}
+.alienrpg .synth-hum {
+  display: block;
+  width: 153px;
+  height: 87px;
+  margin-left: auto;
+  margin-right: auto;
+  background-size: 100%;
+  border: 0;
+  background: url(../images/mother-instructions/synth-hum.webp);
+}
+.alienrpg .inventory-tab-img {
+  display: block;
+  width: 600px;
+  height: 435px;
+  background: url(../images/mother-instructions/inventory-tab.webp);
+  margin-left: auto;
+  margin-right: auto;
+  background-size: 100%;
+  border: 0;
+}
+.alienrpg .inv-context-menu-img {
+  display: block;
+  width: 151px;
+  height: 70px;
+  background: url(../images/mother-instructions/inv-context-menu.webp);
+  margin-left: auto;
+  margin-right: auto;
+  background-size: 100%;
+  border: 0;
+}
+.alienrpg .status-icons-img {
+  display: block;
+  width: 230px;
+  height: 229px;
+  background: url(../images/mother-instructions/status-icons.webp);
+  margin-left: auto;
+  margin-right: auto;
+  background-size: 100%;
+  border: 0;
+}
+.alienrpg .enc-icon-img {
+  display: block;
+  width: 230px;
+  height: 207px;
+  background: url(../images/mother-instructions/enc-icon.webp);
+  margin-left: auto;
+  margin-right: auto;
+  background-size: 100%;
+  border: 0;
+}
+.alienrpg .spaceship-sheet-img {
+  display: block;
+  width: 497px;
+  height: 353px;
+  margin-left: auto;
+  margin-right: auto;
+  background-size: 100%;
+  border: 0;
+  background: url(../images/mother-instructions/spaceship-modules.webp);
+}
+.alienrpg .spaceship-header1 {
+  display: block;
+  width: 402px;
+  height: 632px;
+  margin-left: auto;
+  margin-right: auto;
+  background-size: 100%;
+  border: 0;
+  background: url(../images/mother-instructions/spaceship-header1.webp);
+}
+.alienrpg .spaceship-modules {
+  display: block;
+  width: 497px;
+  height: 353px;
+  margin-left: auto;
+  margin-right: auto;
+  background-size: 100%;
+  border: 0;
+  background: url(../images/mother-instructions/spaceship-sheet-img.webp);
+}
+.alienrpg .spaceship-comtech {
+  display: block;
+  width: 395px;
+  height: 262px;
+  background: url(../images/mother-instructions/spaceship-comtech.webp);
+  margin-left: auto;
+  margin-right: auto;
+  background-size: 100%;
+  border: 0;
+}
+.alienrpg :root {
+  --aliengreen: hsl(84, 100%, 59%);
+  --aliendarkergreen: hsl(141, 60%, 40%);
+  --alienitemselect: hsl(70, 80%, 74%);
+  --alienoddtab: hsl(72, 29%, 7%);
+  --blue: hsl(224, 75%, 62%);
+  --black: hsl(0, 0%, 0%);
+  --white: hsl(0, 0%, 100%);
+  --alientextjournal: hsl(187, 52%, 80%);
+  --journalback: url(../images/mother-instructions/indbackground2.png);
+  --evolvedjournalback: hsl(0, 0%, 0%);
+  --chatbackground: url(../images/IndBackground3.png);
+  --alienchatfont: "Blinker", sans-serif;
+  --alienchatwhite: hsl(0, 0%, 100%);
+  --alienchatred: hsl(0, 100%, 50%);
+  --alienchatredshadow: hsl(0, 0%, 90%);
+  --alienchatblue: hsl(240deg 42% 72%);
+  --alienchatlightblue: hsl(120, 97%, 41%);
+  --alienchatlightgreen: hsl(120, 97%, 41%);
+  --alienchatgoldenrod: hsl(43, 74%, 49%);
+  --table-row-color-even: hsl(43, 74%, 49%);
+  --color-underline-header: hsl(12, 62%, 29%);
+}
+.alienrpg {
+  /* class applies to select element itself, not a wrapper element */
+}
+.alienrpg .select-css {
+  display: block;
+  font-size: 15px;
+  font-family: var(--alienfont);
+  font-weight: 700;
+  color: var(--aliengreen);
+  line-height: 15px;
+  width: 100%;
+  max-width: 90%; /* useful when width is set to anything other than 100% */
+  box-sizing: border-box;
+  margin: 0;
+  border: 1px solid var(--aliengreen);
+  box-shadow: 0 1px 0 1px var(--black);
+  border-radius: 0.5em;
+  -moz-appearance: none;
+  -webkit-appearance: none;
+  appearance: none;
+  height: 25px;
+  /* note: bg image below uses 2 urls. The first is an svg data uri for the arrow icon, and the second is the gradient. 
+  	for the icon, if you want to change the color, be sure to use `%23` instead of `#`, since it's a url. You can also swap in a different svg icon or an external image reference
+
+  */
+  background-image: url(../images/downarrow.webp);
+  background-repeat: no-repeat, repeat;
+  /* arrow icon position (1em from the right, 50% vertical) , then gradient position*/
+  background-position: right 0.7em top 50%, 0 0;
+  /* icon size, then gradient */
+  background-size: 1em auto, 100%;
+}
+.alienrpg {
+  /* Hide arrow icon in IE browsers */
+}
+.alienrpg .select-css::-ms-expand {
+  display: none;
+}
+.alienrpg {
+  /* Hover style */
+}
+.alienrpg .select-css:hover {
+  color: inherit;
+}
+.alienrpg {
+  /* Focus style */
+}
+.alienrpg .select-css:focus {
+  color: inherit;
+  /* It'd be nice to use -webkit-focus-ring-color here but it doesn't work on box-shadow */
+  box-shadow: 0 0 1px 1px var(--aliengreen);
+  box-shadow: 0 0 0 1px -moz-mac-focusring var(--aliengreen);
+  color: var(--aliengreen);
+  outline: none;
+  background-color: var(--black);
+}
+.alienrpg {
+  /* Set options to normal weight */
+}
+.alienrpg .select-css option {
+  font-weight: normal;
+  background: var(--black);
+}
+.alienrpg {
+  /* Support for rtl text, explicit support for Arabic and Hebrew */
+}
+.alienrpg *[dir=rtl] .select-css,
+.alienrpg :root:lang(ar) .select-css,
+.alienrpg :root:lang(iw) .select-css {
+  background-position: left 0.7em top 50%, 0 0;
+  padding: 0.6em 0.8em 0.5em 1.4em;
+}
+.alienrpg {
+  /* Disabled styles */
+}
+.alienrpg .select-css:disabled,
+.alienrpg .select-css[aria-disabled=true] {
+  color: var(--aliengreen);
+  background-image: url(../images/downarrow.webp);
+  background-repeat: no-repeat, repeat;
+}
+.alienrpg .select-css:disabled:hover,
+.alienrpg .select-css[aria-disabled=true] {
+  border-color: hsl(0, 0%, 67%);
 }
 .alienrpg {
   /*

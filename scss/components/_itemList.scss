@@ -1,0 +1,162 @@
+@use "../utils/colors";
+
+.encumbrance {
+  background: hsla(0, 0%, 0%, 0.1);
+  height: 12px;
+  margin-top: 5px;
+  border: 1px solid hsl(0, 0%, 7%);
+  border-radius: 3px;
+  position: relative;
+  width: calc(100% - 20px);
+}
+
+.encumbrance .encumbrance-bar {
+  position: absolute;
+  top: 1px;
+  left: 1px;
+  background: var(--aliengreen);
+  height: 8px;
+  border: 1px solid hsl(30, 32%, 33%);
+  border-radius: 3px;
+}
+
+.encumbrance .encumbrance-label {
+  position: absolute;
+  top: -3px;
+  height: 16px;
+  font-size: 16px;
+  line-height: 16px;
+  color: colors.$c-black;
+  background: hsla(0, 0%, 100%, 0.4);
+  padding: 0 3px;
+}
+
+.encumbrance .encumbrance-breakpoint {
+  position: absolute;
+  left: 50%;
+}
+
+.encumbrance .arrow-up {
+  bottom: 0;
+  width: 0;
+  height: 0;
+  border-left: 4px solid transparent;
+  border-right: 4px solid transparent;
+  border-bottom: 4px solid hsl(0, 0%, 40%);
+}
+
+.encumbrance .arrow-down {
+  top: 0;
+  width: 0;
+  height: 0;
+  border-left: 4px solid transparent;
+  border-right: 4px solid transparent;
+  border-top: 4px solid hsl(0, 0%, 40%);
+}
+
+.encumbrance.encumbered .arrow-up {
+  border-bottom: 4px solid colors.$c-white;
+}
+
+.encumbrance.encumbered .arrow-down {
+  border-top: 4px solid colors.$c-white;
+}
+.encumbrance.encumbered .encumbrance-bar {
+  position: absolute;
+  top: 1px;
+  left: 1px;
+  background: hsl(7, 100%, 50%);
+  height: 8px;
+  border: 1px solid hsl(66, 75%, 45%);
+  border-radius: 3px;
+}
+
+/* @group Blink */
+.blink {
+  -webkit-animation: blink 2s linear infinite;
+  -moz-animation: blink 2s linear infinite;
+  -ms-animation: blink 2s linear infinite;
+  -o-animation: blink 2s linear infinite;
+  animation: blink 2s linear infinite;
+}
+@-webkit-keyframes blink {
+  0% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 1;
+  }
+  50.01% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+@-moz-keyframes blink {
+  0% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 1;
+  }
+  50.01% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+@-ms-keyframes blink {
+  0% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 1;
+  }
+  50.01% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+@-o-keyframes blink {
+  0% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 1;
+  }
+  50.01% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+@keyframes blink {
+  0% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 1;
+  }
+  50.01% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+/* @end */
+
+.ALIENRPG #rcorners {
+  border-radius: 15px;
+  background-color: #c7d9c4;
+  background-position: left top;
+  padding: 6px;
+  box-shadow: -10px 9px 9px #666666;
+  border: 3px black;
+  border-style: double;
+}
